@@ -10,7 +10,7 @@ Make sure the `correct inference` is selected in the [chat settings.](https://gi
 If the inference is correct, but the error persists, it is possible that the model is in an old format and needs to be converted and requatized from the original model.
 Scripts for inference and quantization you can find here:
 [LLaMA, LLaMA 2, Falcon, Starcoder Alpaca, GPT4All, Chinese LLaMA, Vigogne, Vicuna, Koala, OpenBuddy, Pygmalion 7B, WizardLM, Baichuan-7B, Aquila-7B, Mistral](https://github.com/ggerganov/llama.cpp)
-  / Metharme 7B
+
 [GPT-2, GPT-NEOX, Replit](https://github.com/ggerganov/ggml)
 
 ## Eval error

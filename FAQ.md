@@ -25,3 +25,7 @@ To build with QKK_64 support uncomment `.unsafeFlags(["-DGGML_QKK_64"])` in Pack
 
 ## Why Extended Virtual Addressing Entitlement required? 
 `Extended Virtual Addressing` and `increased-memory-limit` entitlements is required to run models larger than 3B, otherwise the application may crash. If for some reason you cannot build an application with this entitlement, you can simply `turn it off`.
+
+
+## extras.otherInstrOffset != 0 && "Kind::arm64_adrp_ldr missing extra info"
+[Solution](https://github.com/guinmoon/LLMFarm/issues/19)

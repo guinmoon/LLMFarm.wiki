@@ -7,6 +7,6 @@ System prompt can be specified in the prompt template field according to the fol
 Example:
 ```
 [system](You are a helpful, respectful and honest assistant.)
-### User: {{prompt}}
+### User: {prompt}
 ### Assistant:
 ```

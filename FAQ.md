@@ -30,16 +30,4 @@ To build with QKK_64 support uncomment `.unsafeFlags(["-DGGML_QKK_64"])` in Pack
 ## extras.otherInstrOffset != 0 && "Kind::arm64_adrp_ldr missing extra info"
 [Solution](https://github.com/guinmoon/LLMFarm/issues/19)
 
-## How to use System Prompt
-System promtp can be specified in the prompt template field according to the following rule:
-```
-[system](<system prompt>)
-<template>
-```
 
-Example:
-```
-[system](You are a helpful, respectful and honest assistant.)
-### User: {{prompt}}
-### Assistant:
-```

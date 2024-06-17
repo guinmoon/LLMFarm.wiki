@@ -19,10 +19,6 @@ If the output starts normally but after a while the `eval error` occurs, try inc
 ## Application crashes without warning
 The most common reason for an application crash is lack of memory. You may be using a model that is too large.
 
-## How to enable QKK_64 support
-The version in TestFlight is built for QKK_256
-To build with QKK_64 support uncomment `.unsafeFlags(["-DGGML_QKK_64"])` in Package.swift.
-
 ## Why Extended Virtual Addressing Entitlement required? 
 `Extended Virtual Addressing` and `increased-memory-limit` entitlements is required to run models larger than 3B, otherwise the application may crash. If for some reason you cannot build an application with this entitlement, you can simply `turn it off`.
 

@@ -19,7 +19,6 @@ Example: `<|end|>,user:`.
 Allows you to specify tokens (in string format) that will not be displayed in the prediction results. Tokens are specified using commas.
 Example: `<|end|>,<|assistant|>`.
 
-Translated with DeepL.com (free version)
 
 ## System Prompt
 System prompt can be specified in the prompt template field according to the following rule:
